@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Secure Bank Registration</title>
+</head>
+
+<body style="margin:0;font-family:Calibri;background:linear-gradient(135deg,#003366,#0099cc);">
+
+<center>
+
+<br>
+
+<table width="700" bgcolor="white" cellpadding="20" cellspacing="0" style="border-radius:20px;">
+
+<tr>
+<td align="center">
+
+<h1 style="color:#003366;">🏦 Secure Bank</h1>
+<h2 style="color:#0099cc;">Customer Registration Portal</h2>
+
+<hr>
+
+<form>
+
+<input type="text" placeholder="Full Name" required
+style="width:500px;height:38px;border-radius:25px;padding-left:10px;"><br><br>
+
+<input type="date" required
+style="width:500px;height:38px;border-radius:25px;padding-left:10px;"><br><br>
+
+<input type="email" placeholder="Email Address" required
+style="width:500px;height:38px;border-radius:25px;padding-left:10px;"><br><br>
+
+<input type="tel" placeholder="Mobile Number" required
+style="width:500px;height:38px;border-radius:25px;padding-left:10px;"><br><br>
+
+<input type="text" placeholder="Aadhaar Number" required
+style="width:500px;height:38px;border-radius:25px;padding-left:10px;"><br><br>
+
+<input type="text" placeholder="PAN Number" required
+style="width:500px;height:38px;border-radius:25px;padding-left:10px;"><br><br>
+
+<input type="text" placeholder="Occupation"
+style="width:500px;height:38px;border-radius:25px;padding-left:10px;"><br><br>
+
+<select required style="width:515px;height:40px;border-radius:25px;">
+<option value="">Select Branch</option>
+<option>Hyderabad</option>
+<option>Vijayawada</option>
+<option>Visakhapatnam</option>
+<option>Bengaluru</option>
+<option>Chennai</option>
+</select>
+
+<br><br>
+
+<select required style="width:515px;height:40px;border-radius:25px;">
+<option value="">Choose Account Type</option>
+<option>Savings Account</option>
+<option>Current Account</option>
+<option>Salary Account</option>
+<option>Student Account</option>
+</select>
+
+<br><br>
+
+<input type="text" placeholder="IFSC Code"
+style="width:500px;height:38px;border-radius:25px;padding-left:10px;"><br><br>
+
+<input type="text" placeholder="Nominee Name"
+style="width:500px;height:38px;border-radius:25px;padding-left:10px;"><br><br>
+
+<textarea rows="3" cols="60" placeholder="Residential Address"></textarea>
+
+<br><br>
+
+<select style="width:515px;height:40px;border-radius:25px;">
+<option>Select Security Question</option>
+<option>What is your favourite teacher's name?</option>
+<option>What is your first school name?</option>
+<option>What is your pet name?</option>
+<option>What is your favourite place?</option>
+</select>
+
+<br><br>
+
+<input type="text" placeholder="Security Answer"
+style="width:500px;height:38px;border-radius:25px;padding-left:10px;"><br><br>
+
+<input type="text" placeholder="Create Username" required
+style="width:500px;height:38px;border-radius:25px;padding-left:10px;"><br><br>
+
+<input type="password" placeholder="Create Password" required
+style="width:500px;height:38px;border-radius:25px;padding-left:10px;"><br><br>
+
+<input type="password" placeholder="Confirm Password" required
+style="width:500px;height:38px;border-radius:25px;padding-left:10px;"><br><br>
+
+<input type="checkbox" required>
+I agree to the Bank Terms & Privacy Policy
+
+<br><br>
+
+<input
+type="button"
+value="REGISTER ACCOUNT"
+onclick="registerSuccess()"
+style="width:520px;height:45px;background:#003366;color:white;font-size:18px;border:none;border-radius:30px;cursor:pointer;">
+
+<br><br>
+
+Already Registered?
+<a href="index.html">Login Here</a>
+
+</form>
+
+</td>
+</tr>
+
+</table>
+
+<br>
+
+<font color="white">
+© 2026 Secure Bank | Safe • Fast • Trusted
+</font>
+
+</center>
+
+<script>
+function registerSuccess()
+{
+    alert("🎉 Successfully Completed Your Registration!");
+    window.location.href="index.html";
+}
+</script>
+
+</body>
+</html>
